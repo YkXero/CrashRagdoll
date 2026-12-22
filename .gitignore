@@ -1,0 +1,30 @@
+# Roblox place files
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Generated
+sourcemap.json
+
+# Wally packages (restore with `wally install`)
+Packages/
+ServerPackages/
+
+# Blender scenes and exports (the build scripts in art/ are tracked)
+*.blend
+*.blend[0-9]*
+art/export/
+__pycache__/
+
+# Internal notes and design docs
+*.md
+!/README.md
+
+# Editor / local tooling
+.vscode/
+.cursor/
+.claude/
+.editorconfig
+aftman.toml
+temp_assets/

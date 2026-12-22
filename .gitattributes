@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.rbxl binary
+*.rbxm binary
+
+# Selene's Roblox standard library (selene generate-roblox-std)
+roblox.yml linguist-generated

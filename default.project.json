@@ -1,0 +1,39 @@
+{
+  "name": "GameTemplate",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "$path": "src/replicatedfirst"
+    },
+    "ReplicatedStorage": {
+      "$path": "src/replicatedstorage",
+      "$ignoreUnknownInstances": true,
+      "Packages": {
+        "$path": "Packages",
+        "$ignoreUnknownInstances": true
+      },
+      "Assets": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "ServerScriptService": {
+      "$path": "src/server",
+      "ServerPackages": {
+        "$path": "ServerPackages",
+        "$ignoreUnknownInstances": true
+      }
+    },
+    "StarterGui": {
+      "$ignoreUnknownInstances": true
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/starterplayer"
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/startercharacter"
+      }
+    }
+  }
+}

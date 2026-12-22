@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: CompeyDev/setup-rokit@v0.2.2
+      - name: Install packages
+        run: wally install
+      - name: Lint
+        run: selene src
+      - name: Unit tests
+        run: lune run tests/run
+      - name: Build
+        run: rojo build default.project.json -o build.rbxl
